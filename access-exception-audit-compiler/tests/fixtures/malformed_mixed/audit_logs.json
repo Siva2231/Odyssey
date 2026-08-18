@@ -1,0 +1,11 @@
+{
+  "events": [
+    {
+      "event_id": "L-BAD",
+      "event_type": "deployment_approval",
+      "timestamp": "not-a-time",
+      "resource": "cache/prod/session",
+      "approver": "ops"
+    }
+  ]
+}

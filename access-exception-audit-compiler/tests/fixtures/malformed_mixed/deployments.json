@@ -1,0 +1,10 @@
+{
+  "deployments": [
+    {
+      "deployment_id": "D-BAD",
+      "resource": "",
+      "approved_by": "ops",
+      "deployed_at": "2026-01-14T08:00:00Z"
+    }
+  ]
+}

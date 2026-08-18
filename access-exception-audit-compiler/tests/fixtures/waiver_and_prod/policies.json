@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "svc/prod/payments",
+      "owner": "team-pay",
+      "required_role": "pay-admin",
+      "max_duration_hours": 24,
+      "requires_production_approval": true,
+      "risk_tier": "critical"
+    }
+  ]
+}

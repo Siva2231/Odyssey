@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "api/prod/orders",
+      "owner": "team-orders",
+      "required_role": "orders-admin",
+      "max_duration_hours": 12,
+      "requires_production_approval": true,
+      "risk_tier": "high"
+    }
+  ]
+}

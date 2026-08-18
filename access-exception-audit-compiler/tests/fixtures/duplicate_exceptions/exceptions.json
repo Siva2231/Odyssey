@@ -1,0 +1,22 @@
+{
+  "exceptions": [
+    {
+      "exception_id": "EX-A",
+      "user_id": "carol",
+      "resource": "DB/Prod/Analytics",
+      "ticket_id": "TICK-1001",
+      "approved_at": "2026-01-11T10:00:00Z",
+      "expires_at": "2026-01-20T10:00:00Z",
+      "waives": ["role"]
+    },
+    {
+      "exception_id": "EX-B",
+      "user_id": "carol",
+      "resource": "db/prod/analytics",
+      "ticket_id": "TICK-1002",
+      "approved_at": "2026-01-12T10:00:00Z",
+      "expires_at": "2026-01-22T10:00:00Z",
+      "waives": ["role"]
+    }
+  ]
+}

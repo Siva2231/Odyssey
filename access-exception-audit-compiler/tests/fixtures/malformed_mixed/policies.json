@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "cache/prod/session",
+      "owner": "team-cache",
+      "required_role": "cache-admin",
+      "max_duration_hours": 8,
+      "requires_production_approval": false,
+      "risk_tier": "low"
+    }
+  ]
+}

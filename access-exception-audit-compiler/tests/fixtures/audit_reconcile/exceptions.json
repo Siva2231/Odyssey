@@ -1,0 +1,13 @@
+{
+  "exceptions": [
+    {
+      "exception_id": "EX-300",
+      "user_id": "dave",
+      "resource": "api/prod/orders",
+      "ticket_id": "TICK-3001",
+      "approved_at": "2026-01-13T08:00:00Z",
+      "expires_at": "2026-01-20T08:00:00Z",
+      "waives": []
+    }
+  ]
+}

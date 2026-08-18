@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "blob/prod/archive",
+      "owner": "team-blob",
+      "required_role": "blob-admin",
+      "max_duration_hours": 24,
+      "requires_production_approval": false,
+      "risk_tier": "unknown"
+    }
+  ]
+}

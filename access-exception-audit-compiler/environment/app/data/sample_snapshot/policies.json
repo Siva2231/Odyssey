@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "db/prod/customers",
+      "owner": "team-data",
+      "required_role": "data-admin",
+      "max_duration_hours": 72,
+      "requires_production_approval": false,
+      "risk_tier": "high"
+    }
+  ]
+}

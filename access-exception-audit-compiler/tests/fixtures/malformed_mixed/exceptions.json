@@ -1,0 +1,13 @@
+{
+  "exceptions": [
+    {
+      "exception_id": "EX-BAD",
+      "user_id": "erin",
+      "resource": "cache/prod/session",
+      "ticket_id": "bad",
+      "approved_at": "bad-time",
+      "expires_at": "2026-01-20T09:00:00Z",
+      "waives": ["role"]
+    }
+  ]
+}

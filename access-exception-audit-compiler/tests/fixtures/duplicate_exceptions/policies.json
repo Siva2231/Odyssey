@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "db/prod/analytics",
+      "owner": "",
+      "required_role": "analytics-admin",
+      "max_duration_hours": 48,
+      "requires_production_approval": false,
+      "risk_tier": "medium"
+    }
+  ]
+}

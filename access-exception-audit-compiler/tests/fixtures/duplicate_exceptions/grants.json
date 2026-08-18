@@ -1,0 +1,12 @@
+{
+  "grants": [
+    {
+      "grant_id": "G-200",
+      "user_id": "carol",
+      "resource": "db/prod/analytics",
+      "role": "engineer",
+      "granted_at": "2026-01-14T08:00:00Z",
+      "expires_at": "2026-01-16T08:00:00Z"
+    }
+  ]
+}

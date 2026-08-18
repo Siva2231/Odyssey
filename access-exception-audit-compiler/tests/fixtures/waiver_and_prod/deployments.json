@@ -1,0 +1,10 @@
+{
+  "deployments": [
+    {
+      "deployment_id": "D-100",
+      "resource": "svc/prod/payments",
+      "approved_by": "",
+      "deployed_at": "2026-01-12T09:00:00Z"
+    }
+  ]
+}

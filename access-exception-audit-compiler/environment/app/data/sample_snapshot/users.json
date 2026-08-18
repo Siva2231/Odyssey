@@ -1,0 +1,5 @@
+{
+  "users": [
+    {"user_id": "alice", "display_name": "Alice"}
+  ]
+}
