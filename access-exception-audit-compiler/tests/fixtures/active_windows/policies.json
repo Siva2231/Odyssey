@@ -1,0 +1,12 @@
+{
+  "policies": [
+    {
+      "resource": "queue/prod/jobs",
+      "owner": "team-queue",
+      "required_role": "queue-admin",
+      "max_duration_hours": 6,
+      "requires_production_approval": false,
+      "risk_tier": "medium"
+    }
+  ]
+}

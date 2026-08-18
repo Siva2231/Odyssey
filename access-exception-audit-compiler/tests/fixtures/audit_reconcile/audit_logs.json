@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "event_id": "L-300A",
+      "event_type": "exception_decision",
+      "timestamp": "2026-01-15T01:45:00Z",
+      "user_id": "dave",
+      "resource": "api/prod/orders",
+      "decision": "approved",
+      "ticket_id": "TICK-3001"
+    },
+    {
+      "event_id": "L-300B",
+      "event_type": "exception_decision",
+      "timestamp": "2026-01-15T01:45:00Z",
+      "user_id": "dave",
+      "resource": "api/prod/orders",
+      "decision": "revoked",
+      "ticket_id": "TICK-3001"
+    },
+    {
+      "event_id": "L-300C",
+      "event_type": "deployment_approval",
+      "timestamp": "2026-01-15T01:20:00Z",
+      "resource": "api/prod/orders",
+      "approver": "ops-lead"
+    }
+  ]
+}

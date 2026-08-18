@@ -1,0 +1,14 @@
+{
+  "exceptions": [
+    {
+      "exception_id": "EX-500",
+      "user_id": "frank",
+      "resource": "queue/prod/jobs",
+      "ticket_id": "TICK-5001",
+      "approved_at": "2026-01-13T08:00:00Z",
+      "expires_at": "2026-01-20T08:00:00Z",
+      "waives": ["role"],
+      "revoked_at": "2026-01-14T09:00:00Z"
+    }
+  ]
+}

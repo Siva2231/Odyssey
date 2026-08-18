@@ -1,0 +1,11 @@
+{
+  "events": [
+    {
+      "event_id": "L-100",
+      "event_type": "deployment_approval",
+      "timestamp": "2026-01-12T09:00:00Z",
+      "resource": "svc/prod/payments",
+      "approver": "mgr-1"
+    }
+  ]
+}
